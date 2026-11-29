@@ -53,6 +53,54 @@ These figures come from the project's Tableau calculations and should be interpr
 5. **Road networks** : vehicles, road categories, and accident severity
 6. **Act** : findings, prevention directions, and methodological limitations
 
+## Visualization gallery
+
+The following nine charts are exported from the Tableau project. Explore the interactive story above for filters and tooltips.
+
+### 1. Spatial and temporal analysis
+
+**Geographic concentration of accidents**
+
+![Geographic density](screenshots/01-geographic-density.png)
+
+**Monthly accident trends**
+
+![Monthly trends](screenshots/02-monthly-trends.png)
+
+**Accident frequency by day and hour**
+
+![Day and hour heatmap](screenshots/03-day-hour-heatmap.png)
+
+### 2. Traffic conditions and severity
+
+**Fatal accident share by lighting conditions**
+
+![Lighting and severity](screenshots/04-lighting-severity.png)
+
+**Accident frequency and severity by weather**
+
+![Weather and severity](screenshots/05-weather-severity.png)
+
+### 3. Road-user profiles
+
+**Age and injury severity**
+
+![Age and injury severity](screenshots/06-age-injury-severity.png)
+
+**Injury severity by sex**
+
+![Sex and injury severity](screenshots/07-sex-injury-severity.png)
+
+### 4. Vehicles and road infrastructure
+
+**Vehicle categories**
+
+![Vehicle categories](screenshots/08-vehicle-categories.png)
+
+**Accident frequency and severity by road type**
+
+![Road types](screenshots/09-road-types.png)
+
 ## Selected findings
 
 - Road accidents cluster around major urban areas, with pronounced activity in late afternoon.
@@ -76,7 +124,7 @@ These are descriptive associations, not proof of causation or individual risk. I
 data/             # 2025 BAAC CSV files
 documentation/    # Dataset definitions and methodological notes
 tableau/          # Final packaged Tableau workbook
-screenshots/      # Screenshots of the six story pages
+screenshots/      # Nine individual Tableau visualizations
 README.md
 .gitignore
 ```
