@@ -27,6 +27,27 @@ Source : **Bases de données annuelles des accidents corporels de la circulation
 
 Les tables sont reliées par les identifiants d’accident et, pour les véhicules et usagers, par les identifiants de véhicule.
 
+## Modélisation et relations entre les données
+
+Le modèle logique Tableau repose sur quatre tables reliées, en conservant leurs niveaux de granularité respectifs : accident, lieu, véhicule et usager.
+
+```mermaid
+flowchart LR
+    C["Caractéristiques"] ---|Num_Acc| L["Lieux"]
+    C ---|Num_Acc| V["Véhicules"]
+    V ---|"Identifiant du véhicule"| U["Usagers"]
+```
+
+| Relation | Clé logique | Objectif |
+| --- | --- | --- |
+| Caractéristiques — Lieux | Identifiant d’accident (Num_Acc) | Associer chaque accident à son infrastructure routière |
+| Caractéristiques — Véhicules | Identifiant d’accident (Num_Acc) | Identifier les véhicules impliqués |
+| Véhicules — Usagers | Identifiant de véhicule | Associer les usagers aux véhicules concernés |
+
+Cette organisation permet de croiser les dimensions géographiques, temporelles, environnementales et humaines sans aplatir systématiquement les quatre tables dans une jointure physique unique. Le comptage distinct des identifiants d’accident est important pour éviter les doubles comptages lors des analyses impliquant plusieurs véhicules ou usagers.
+
+Le schéma représente les relations logiques visibles dans Tableau ; les paramètres exacts des clés et des cardinalités sont à vérifier dans le classeur.
+
 ## Indicateurs clés
 
 | Indicateur | Valeur |
