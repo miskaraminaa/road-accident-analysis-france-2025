@@ -2,7 +2,7 @@
 
 **Analyse interactive des accidents corporels de la circulation à partir des données ouvertes BAAC, réalisée avec Tableau Public.**
 
-[Explorer l’histoire interactive sur Tableau Public](https://public.tableau.com/app/profile/amina.miskar/viz/AccidentalitroutireenFranceAnalyse2025/AccidentalitroutireenFrance-2025)
+[Explorer l’histoire interactive sur Tableau Public](https://public.tableau.com/app/profile/amina.miskar/viz/Accidentalite_2025_Publication/AccidentalitroutireenFrance-2025)
 
 ## Présentation du projet
 
