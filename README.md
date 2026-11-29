@@ -1,4 +1,4 @@
-# Road Safety Analytics — France 2025
+# Road Safety Analytics - France 2025
 
 **Interactive Tableau analysis of road traffic accidents in France using BAAC open data.**
 
@@ -16,7 +16,7 @@ How do location, time, traffic conditions, and road-user characteristics help de
 
 ## Data
 
-Source: French government open data, **BAAC — Bases de données annuelles des accidents corporels de la circulation**, 2025 ([data.gouv.fr](https://www.data.gouv.fr/)).
+Source: French government open data, **BAAC Bases de données annuelles des accidents corporels de la circulation**, 2025 ([data.gouv.fr](https://www.data.gouv.fr/)).
 
 Four related tables are used:
 
@@ -46,12 +46,12 @@ These figures come from the project's Tableau calculations and should be interpr
 
 ## Interactive story
 
-1. **Discover** — context, objectives, dataset, and key figures
-2. **Territories** — spatial concentration, monthly trends, and day/hour patterns
-3. **Severity** — lighting, weather, and the share of fatal accidents
-4. **Road users** — age, sex, and injury severity
-5. **Road networks** — vehicles, road categories, and accident severity
-6. **Act** — findings, prevention directions, and methodological limitations
+1. **Discover** : context, objectives, dataset, and key figures
+2. **Territories** : spatial concentration, monthly trends, and day/hour patterns
+3. **Severity** : lighting, weather, and the share of fatal accidents
+4. **Road users** : age, sex, and injury severity
+5. **Road networks** : vehicles, road categories, and accident severity
+6. **Act** : findings, prevention directions, and methodological limitations
 
 ## Selected findings
 
@@ -87,7 +87,7 @@ Tableau Public · Data visualization · Data modeling · Business Intelligence �
 
 ## Author
 
-Academic data visualization project — Nantes Université, M1 ATAL (2026–2027).
+Miskar Amina - Academic data visualization project - Nantes Université, M1 ATAL (2026–2027).
 
 ## Acknowledgement
 
