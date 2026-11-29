@@ -1,142 +1,138 @@
-# Road Safety Analytics - France 2025
+# Accidentalité routière en France — Analyse 2025
 
-**Interactive Tableau analysis of road traffic accidents in France using BAAC open data.**
+**Analyse interactive des accidents corporels de la circulation à partir des données ouvertes BAAC, réalisée avec Tableau Public.**
 
-[Explore the interactive Tableau story](https://public.tableau.com/app/profile/amina.miskar/viz/AccidentalitroutireenFranceAnalyse2025/AccidentalitroutireenFrance-2025)
+[Explorer l’histoire interactive sur Tableau Public](https://public.tableau.com/app/profile/amina.miskar/viz/AccidentalitroutireenFranceAnalyse2025/AccidentalitroutireenFrance-2025)
 
-## Overview
+## Présentation du projet
 
-This project explores the spatial and temporal distribution of road accidents in France in 2025, the severity of accidents under different environmental conditions, the profiles of involved road users, and the vehicle and road categories represented in the data.
+Ce projet étudie la répartition spatiale et temporelle des accidents routiers en France en 2025, leur gravité selon les conditions de circulation, les profils des usagers impliqués ainsi que les catégories de véhicules et de routes.
 
-The work combines data modeling, interactive visualization, and data storytelling in Tableau Public.
+Il associe modélisation des données, visualisation interactive et narration visuelle pour faciliter la compréhension des enjeux de sécurité routière.
 
-## Research question
+## Problématique
 
-How do location, time, traffic conditions, and road-user characteristics help describe the frequency and severity of road accidents in France?
+Comment la localisation, le moment, les conditions de circulation et les profils des usagers permettent-ils de caractériser la fréquence et la gravité des accidents routiers en France ?
 
-## Data
+## Données utilisées
 
-Source: French government open data, **BAAC Bases de données annuelles des accidents corporels de la circulation**, 2025 ([data.gouv.fr](https://www.data.gouv.fr/)).
+Source : **Bases de données annuelles des accidents corporels de la circulation (BAAC), année 2025**, disponibles sur [data.gouv.fr](https://www.data.gouv.fr/).
 
-Four related tables are used:
-
-| Dataset | Content |
+| Fichier | Contenu |
 | --- | --- |
-| `caract-2025.csv` | Accident date, time, location, lighting and weather |
-| `lieux-2025.csv` | Road and infrastructure characteristics |
-| `vehicules-2025.csv` | Involved vehicles and categories |
-| `usagers-2025.csv` | Road-user characteristics and injury severity |
+| `caract-2025.csv` | Date, heure, localisation, luminosité et météo |
+| `lieux-2025.csv` | Caractéristiques des routes et infrastructures |
+| `vehicules-2025.csv` | Véhicules impliqués et catégories |
+| `usagers-2025.csv` | Caractéristiques des usagers et gravité des blessures |
 
-Accident identifiers link tables, while vehicle identifiers support relations between vehicles and users.
+Les tables sont reliées par les identifiants d’accident et, pour les véhicules et usagers, par les identifiants de véhicule.
 
-## Key indicators
+## Indicateurs clés
 
-The published Tableau story reports:
-
-| Indicator | Value |
+| Indicateur | Valeur |
 | --- | ---: |
-| Road accidents involving injury | 55,093 |
-| Fatal accidents | 3,323 |
-| Road users involved | 126,376 |
-| Road users killed | 3,515 |
-| Hospitalized injured road users | 19,601 |
-| Share of fatal accidents | 6.03% |
+| Accidents corporels | 55 093 |
+| Accidents mortels | 3 323 |
+| Usagers impliqués | 126 376 |
+| Usagers décédés | 3 515 |
+| Blessés hospitalisés | 19 601 |
+| Proportion d’accidents mortels | 6,03 % |
 
-These figures come from the project's Tableau calculations and should be interpreted in the context of the BAAC data and its definitions.
+Ces chiffres proviennent des calculs Tableau du projet et doivent être interprétés selon les définitions des données BAAC.
 
-## Interactive story
+## Parcours interactif
 
-1. **Discover** : context, objectives, dataset, and key figures
-2. **Territories** : spatial concentration, monthly trends, and day/hour patterns
-3. **Severity** : lighting, weather, and the share of fatal accidents
-4. **Road users** : age, sex, and injury severity
-5. **Road networks** : vehicles, road categories, and accident severity
-6. **Act** : findings, prevention directions, and methodological limitations
+1. **Découvrir** — contexte, objectifs, données et chiffres clés.
+2. **Territoires** — concentrations géographiques et tendances temporelles.
+3. **Gravité** — luminosité, météo et proportion d’accidents mortels.
+4. **Usagers** — âge, sexe et gravité des blessures.
+5. **Réseaux** — véhicules, catégories de routes et gravité.
+6. **Agir** — enseignements, pistes de prévention et limites.
 
-## Visualization gallery
+## Galerie des visualisations
 
-The following nine charts are exported from the Tableau project. Explore the interactive story above for filters and tooltips.
+Les neuf graphiques suivants sont issus du projet Tableau. La version interactive permet d’explorer les filtres et les infobulles.
 
-### 1. Spatial and temporal analysis
+### 1. Analyse spatio-temporelle
 
-**Geographic concentration of accidents**
+**Concentration géographique des accidents**
 
-![Geographic density](screenshots/01-geographic-density.png)
+![Concentration géographique](screenshots/01-geographic-density.png)
 
-**Monthly accident trends**
+**Évolution mensuelle des accidents**
 
-![Monthly trends](screenshots/02-monthly-trends.png)
+![Évolution mensuelle](screenshots/02-monthly-trends.png)
 
-**Accident frequency by day and hour**
+**Fréquence des accidents par jour et heure**
 
-![Day and hour heatmap](screenshots/03-day-hour-heatmap.png)
+![Carte de chaleur temporelle](screenshots/03-day-hour-heatmap.png)
 
-### 2. Traffic conditions and severity
+### 2. Conditions de circulation et gravité
 
-**Fatal accident share by lighting conditions**
+**Proportion d’accidents mortels selon la luminosité**
 
-![Lighting and severity](screenshots/04-lighting-severity.png)
+![Luminosité et gravité](screenshots/04-lighting-severity.png)
 
-**Accident frequency and severity by weather**
+**Fréquence et gravité selon la météo**
 
-![Weather and severity](screenshots/05-weather-severity.png)
+![Météo et gravité](screenshots/05-weather-severity.png)
 
-### 3. Road-user profiles
+### 3. Profil des usagers
 
-**Age and injury severity**
+**Usagers par âge et gravité des blessures**
 
-![Age and injury severity](screenshots/06-age-injury-severity.png)
+![Âge et gravité des blessures](screenshots/06-age-injury-severity.png)
 
-**Injury severity by sex**
+**Gravité des blessures selon le sexe**
 
-![Sex and injury severity](screenshots/07-sex-injury-severity.png)
+![Sexe et gravité des blessures](screenshots/07-sex-injury-severity.png)
 
-### 4. Vehicles and road infrastructure
+### 4. Véhicules et infrastructures routières
 
-**Vehicle categories**
+**Véhicules impliqués par catégorie**
 
-![Vehicle categories](screenshots/08-vehicle-categories.png)
+![Catégories de véhicules](screenshots/08-vehicle-categories.png)
 
-**Accident frequency and severity by road type**
+**Fréquence et gravité selon le type de route**
 
-![Road types](screenshots/09-road-types.png)
+![Catégories de routes](screenshots/09-road-types.png)
 
-## Selected findings
+## Principaux enseignements
 
-- Road accidents cluster around major urban areas, with pronounced activity in late afternoon.
-- The displayed share of fatal accidents is higher at night without public lighting than in daylight (12.95% versus 5.24%).
-- Passenger cars are the most represented vehicle category in the dataset.
-- Comparing accident counts with fatality proportions reveals different patterns across road types.
+- Les accidents se concentrent autour des grandes agglomérations, avec une fréquence marquée en fin de journée.
+- La proportion d’accidents mortels observée la nuit sans éclairage public est supérieure à celle observée en plein jour (12,95 % contre 5,24 %).
+- Les voitures particulières constituent la catégorie de véhicules la plus représentée.
+- La comparaison des volumes d’accidents et des proportions d’accidents mortels révèle des différences selon les catégories de routes.
 
-These are descriptive associations, not proof of causation or individual risk. Interpretation requires caution, especially for categories with few observations.
+Ces associations descriptives ne démontrent ni causalité ni risque individuel. Les catégories comportant peu d’observations doivent être interprétées avec prudence.
 
-## Methodology and limitations
+## Méthodologie et limites
 
-- Tableau calculations and relationships connect the four BAAC tables.
-- Maps, time series, heatmaps, stacked bars, and combined charts support exploration.
-- Fatal-accident counts and deaths are different measures.
-- No traffic exposure denominator (such as vehicle-kilometres) is available for direct comparisons of individual risk.
-- Results describe recorded injury accidents in 2025, rather than all road incidents.
+- Modélisation relationnelle des quatre tables BAAC et création de calculs dans Tableau.
+- Exploration par cartes, séries temporelles, cartes de chaleur, barres empilées et graphiques combinés.
+- Distinction entre le nombre d’accidents mortels et le nombre de personnes décédées.
+- Absence de données d’exposition au trafic, notamment les kilomètres parcourus, nécessaires à une comparaison directe des risques individuels.
+- Analyse limitée aux accidents corporels enregistrés en 2025, et non à l’ensemble des incidents routiers.
 
-## Repository layout
+## Structure du dépôt
 
 ```text
-data/             # 2025 BAAC CSV files
-documentation/    # Dataset definitions and methodological notes
-tableau/          # Final packaged Tableau workbook
-screenshots/      # Nine individual Tableau visualizations
+data/             # Fichiers CSV BAAC 2025
+documentation/    # Définitions et documentation méthodologique
+tableau/          # Classeur Tableau final
+screenshots/      # Neuf visualisations Tableau
 README.md
 .gitignore
 ```
 
-## Tools
+## Outils et compétences mobilisés
 
-Tableau Public · Data visualization · Data modeling · Business Intelligence · Data storytelling
+Tableau Public · Analyse de données · Modélisation relationnelle · Visualisation de données · Informatique décisionnelle · Narration visuelle
 
-## Author
+## Auteure
 
-Miskar Amina - Academic data visualization project - Nantes Université, M1 ATAL (2026–2027).
+**Amina Miskar** — Projet universitaire de visualisation de données, Nantes Université, Master 1 Informatique — ATAL (2026–2027).
 
-## Acknowledgement
+## Source et réutilisation
 
-BAAC road accident datasets are published as French open data. Dataset definitions and applicable reuse conditions are provided by the original publisher.
+Les données BAAC sont publiées en données ouvertes. Les définitions et conditions de réutilisation applicables sont fournies par le producteur des données.
